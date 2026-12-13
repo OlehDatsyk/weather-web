@@ -1,5 +1,9 @@
 # 🌤️ Skyline Weather
 
+> **Live demo:** [weather-web-y0s5.onrender.com](https://weather-web-y0s5.onrender.com) · **Repository:** [OlehDatsyk/weather-web](https://github.com/OlehDatsyk/weather-web)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 A beautiful, modern, full-stack weather dashboard built with **Flask** (Python) on the backend
 and **vanilla HTML5 / CSS3 / JavaScript** on the frontend. Features a glassmorphism UI, dark
 mode, smooth animations, and live weather data from the OpenWeatherMap API.
